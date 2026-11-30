@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English fallback strings. Arabic (values-ar) is the source of truth. -->
+<resources>
+    <string name="app_name">Abdfaith Mobile AI</string>
+    <string name="chat_hint">Type your message in Arabic…</string>
+    <string name="send">Send</string>
+    <string name="models">Models</string>
+    <string name="documents">Documents</string>
+    <string name="images">Images</string>
+    <string name="settings">Settings</string>
+    <string name="offline_ready">Ready — download a model from the Models tab to work offline.</string>
+</resources>

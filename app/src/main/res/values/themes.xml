@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AbdfaithMobileAI" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Original branding: deep teal + warm sand. No copied theme. -->
+        <item name="android:colorPrimary">#0F766E</item>
+        <item name="android:colorPrimaryDark">#0B5953</item>
+        <item name="android:colorAccent">#D97706</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

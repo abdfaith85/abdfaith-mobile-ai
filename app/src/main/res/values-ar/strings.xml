@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arabic strings — the source of truth. Arabic-first. -->
+<resources>
+    <string name="app_name">مساعد عبد فايث</string>
+    <string name="chat_hint">اكتب رسالتك بالعربية…</string>
+    <string name="send">إرسال</string>
+    <string name="models">النماذج</string>
+    <string name="documents">المستندات</string>
+    <string name="images">الصور</string>
+    <string name="settings">الإعدادات</string>
+    <string name="offline_ready">جاهز — حمّل نموذجاً من تبويب النماذج للعمل دون اتصال.</string>
+</resources>
