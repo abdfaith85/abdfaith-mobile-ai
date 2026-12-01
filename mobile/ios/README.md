@@ -30,12 +30,11 @@ mobile/ios/
 
 **المتطلبات:** macOS + Xcode 15 أو أحدث، iOS 17 أو أحدث (هدف النشر)، حساب Apple مجاني يكفي للتشغيل على جهازك.
 
-1. افتح Xcode ← File ← New ← Project ← App، أو أنشئ مشروع SwiftUI جديداً بالاسم `AbdfaithMobileAI`.
-2. أضف ملفات هذا المجلد إلى المشروع (اسحبها إلى Xcode واختر Copy items if needed).
-3. في إعدادات المشروع: فعّل `SwiftUI App Life Cycle` (نقطة الدخول `AbdfaithMobileAIApp`)، واللغة العربية في Localizations إن أردت.
-4. شغّل على المحاكي أو جهازك (Run ▶).
+1. افتح ملف المشروع `mobile/ios/AbdfaithMobileAI.xcodeproj` في Xcode 15 أو أحدث، واختر الـ scheme ‏`AbdfaithMobileAI`.
+2. شغّل على المحاكي أو جهازك (Run ▶).
+3. أو ابنِ نسخة دون توقيع من GitHub Actions عبر `.github/workflows/build.yml` (مهمة `build-ios`).
 
-> ملاحظة: لا يوجد ملف `.xcodeproj` في هذا المجلد — أُضيفت المصادر فقط عمداً، ليُنشأ المشروع في Xcode بلا تعارض. ربط llama.cpp المحلي الفعلي يأتي في v0.2؛ حتى ذلك الحين تُظهر نسخة iOS رسالة صادقة عند طلب استدلال محلي، ولا تدّعي إجابة.
+> ملاحظة: ملف `.xcodeproj` أُنشئ في 2026-12-01 ليبني نسخة iOS في GitHub Actions، ولم يُفتح بعد في Xcode قط — أول فتح محلي قد يطلب تأكيد إعدادات. ربط llama.cpp المحلي الفعلي يأتي في v0.2؛ حتى ذلك الحين تُظهر نسخة iOS رسالة صادقة عند طلب استدلال محلي، ولا تدّعي إجابة.
 
 ### ملاحظات
 
@@ -47,5 +46,4 @@ mobile/ios/
 
 SwiftUI iOS mirror of the Android app: Arabic-first RTL chat, local GGUF models (offline), Arabic PDF documents, and an optional cloud fallback whose key the user enters in Settings and is stored in Keychain only.
 
-**Build:** macOS + Xcode 15+, iOS 17+. Create a new SwiftUI App project named `AbdfaithMobileAI`, add the files in this folder, and Run. No `.xcodeproj` is included by design. Real on-device llama.cpp inference lands in v0.2; until then the app honestly reports that local inference is not yet wired up instead of faking an answer.
-
+**Build:** macOS + Xcode 15+, iOS 17+. Open `mobile/ios/AbdfaithMobileAI.xcodeproj` (scheme `AbdfaithMobileAI`) and Run — or build unsigned in GitHub Actions via `.github/workflows/build.yml` (job `build-ios`). The `.xcodeproj` was generated on 2026-12-01 for CI and has never been opened in Xcode yet. Real on-device llama.cpp inference lands in v0.2; until then the app honestly reports that local inference is not yet wired up instead of faking an answer.

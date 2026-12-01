@@ -1,0 +1,283 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4C4B4457C31C4EDAA8F31ECD /* AbdfaithMobileAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0602D8CAA6745BA9B5C6244 /* AbdfaithMobileAIApp.swift */; };
+		96FBDF53752F451CBD829243 /* ChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = B96F9D57EE3B49C49D2314EE /* ChatMessage.swift */; };
+		83F272A1FE424DED8B4BB491 /* GgufModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 062FF676538042F39D2E7A14 /* GgufModel.swift */; };
+		2C7BEB8DEF1A4F48BE7F434E /* InferenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F15736539EC54920A85FE952 /* InferenceService.swift */; };
+		C1EABA01DFC047E18C846932 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAE8542F48C24EA68848A98D /* KeychainHelper.swift */; };
+		3A80ABC07C9A4762975CF41E /* ModelStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3E7C454396D477D8F17F59B /* ModelStore.swift */; };
+		B99756F46C7146C3BDF04974 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 658A3816688B40F592E80167 /* ChatView.swift */; };
+		046EF46C629E48B7A179A9E7 /* DocumentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19B73483A2C549A2BEDB1F21 /* DocumentsView.swift */; };
+		EA7DA363AB0C46F3BBBF4D0B /* ModelsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4338D91BE4D34BBC8E3F8CD9 /* ModelsView.swift */; };
+		943B474D18C94D5E83E760F7 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FC9839C35844739AEE8FD54 /* SettingsView.swift */; };
+		DECD41F349A8412F8F668982 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 99659C03F21A4A24AE282519 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A0602D8CAA6745BA9B5C6244 /* AbdfaithMobileAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AbdfaithMobileAIApp.swift; sourceTree = "<group>"; };
+		B96F9D57EE3B49C49D2314EE /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/ChatMessage.swift; sourceTree = "<group>"; };
+		062FF676538042F39D2E7A14 /* GgufModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/GgufModel.swift; sourceTree = "<group>"; };
+		F15736539EC54920A85FE952 /* InferenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/InferenceService.swift; sourceTree = "<group>"; };
+		EAE8542F48C24EA68848A98D /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/KeychainHelper.swift; sourceTree = "<group>"; };
+		D3E7C454396D477D8F17F59B /* ModelStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/ModelStore.swift; sourceTree = "<group>"; };
+		658A3816688B40F592E80167 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ChatView.swift; sourceTree = "<group>"; };
+		19B73483A2C549A2BEDB1F21 /* DocumentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/DocumentsView.swift; sourceTree = "<group>"; };
+		4338D91BE4D34BBC8E3F8CD9 /* ModelsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ModelsView.swift; sourceTree = "<group>"; };
+		7FC9839C35844739AEE8FD54 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/SettingsView.swift; sourceTree = "<group>"; };
+		99659C03F21A4A24AE282519 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		30660494E617429C93D0618F /* AbdfaithMobileAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AbdfaithMobileAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DC18CABF6D704D8E9A9CEBB5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1B303BE39E5A477AADD8E90E = {
+			isa = PBXGroup;
+			children = (
+				7D24C7EC7D144835AFF7F9AE /* AbdfaithMobileAI */,
+				78C9DC6B225B48F69DEE06BA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7D24C7EC7D144835AFF7F9AE /* AbdfaithMobileAI */ = {
+			isa = PBXGroup;
+			children = (
+				A0602D8CAA6745BA9B5C6244 /* AbdfaithMobileAIApp.swift */,
+				99659C03F21A4A24AE282519 /* Assets.xcassets */,
+				A81B34820B9749DDBAE1CDB8 /* Models */,
+				3E48B926C6C24C19BE855AF3 /* Services */,
+				77C342F0A4914686915A60F8 /* Views */,
+			);
+			sourceTree = "<group>";
+		};
+		A81B34820B9749DDBAE1CDB8 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B96F9D57EE3B49C49D2314EE /* ChatMessage.swift */,
+				062FF676538042F39D2E7A14 /* GgufModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3E48B926C6C24C19BE855AF3 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F15736539EC54920A85FE952 /* InferenceService.swift */,
+				EAE8542F48C24EA68848A98D /* KeychainHelper.swift */,
+				D3E7C454396D477D8F17F59B /* ModelStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		77C342F0A4914686915A60F8 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				658A3816688B40F592E80167 /* ChatView.swift */,
+				19B73483A2C549A2BEDB1F21 /* DocumentsView.swift */,
+				4338D91BE4D34BBC8E3F8CD9 /* ModelsView.swift */,
+				7FC9839C35844739AEE8FD54 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		78C9DC6B225B48F69DEE06BA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				30660494E617429C93D0618F /* AbdfaithMobileAI.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5E3842AF8B094923ADCCB1A2 /* AbdfaithMobileAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9948A869687A4E578FA9B11D /* Build configuration list for PBXNativeTarget "AbdfaithMobileAI" */;
+			buildPhases = (
+				36ED4616E4274BC59F44DE6A /* Sources */,
+				DC18CABF6D704D8E9A9CEBB5 /* Frameworks */,
+				9476BA7CD4B74F309E2B150B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AbdfaithMobileAI;
+			productName = AbdfaithMobileAI;
+			productReference = 30660494E617429C93D0618F /* AbdfaithMobileAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E3472B36DD654F2AA02D3AD0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					5E3842AF8B094923ADCCB1A2 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 320DACE5F12541F1B880D183 /* Build configuration list for PBXProject "AbdfaithMobileAI" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ar;
+			mainGroup = 1B303BE39E5A477AADD8E90E;
+			productRefGroup = 78C9DC6B225B48F69DEE06BA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5E3842AF8B094923ADCCB1A2 /* AbdfaithMobileAI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9476BA7CD4B74F309E2B150B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DECD41F349A8412F8F668982 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		36ED4616E4274BC59F44DE6A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C4B4457C31C4EDAA8F31ECD /* AbdfaithMobileAIApp.swift in Sources */,
+				96FBDF53752F451CBD829243 /* ChatMessage.swift in Sources */,
+				83F272A1FE424DED8B4BB491 /* GgufModel.swift in Sources */,
+				2C7BEB8DEF1A4F48BE7F434E /* InferenceService.swift in Sources */,
+				C1EABA01DFC047E18C846932 /* KeychainHelper.swift in Sources */,
+				3A80ABC07C9A4762975CF41E /* ModelStore.swift in Sources */,
+				B99756F46C7146C3BDF04974 /* ChatView.swift in Sources */,
+				046EF46C629E48B7A179A9E7 /* DocumentsView.swift in Sources */,
+				EA7DA363AB0C46F3BBBF4D0B /* ModelsView.swift in Sources */,
+				943B474D18C94D5E83E760F7 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		EE53DCFF737C46D1A4E6D0F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		375C76340E5A4D27A1265637 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		41C0523384B14794B0AA5EB4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "AbdfaithMobileAI";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.abdfaith.mobileai;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		351BC4C1693442FEAB0E27EB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "AbdfaithMobileAI";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.abdfaith.mobileai;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		320DACE5F12541F1B880D183 /* Build configuration list for PBXProject "AbdfaithMobileAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EE53DCFF737C46D1A4E6D0F0 /* Debug */,
+				375C76340E5A4D27A1265637 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9948A869687A4E578FA9B11D /* Build configuration list for PBXNativeTarget "AbdfaithMobileAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				41C0523384B14794B0AA5EB4 /* Debug */,
+				351BC4C1693442FEAB0E27EB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E3472B36DD654F2AA02D3AD0 /* Project object */;
+}
