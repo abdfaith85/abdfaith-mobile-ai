@@ -22,15 +22,15 @@
 
 /* Begin PBXFileReference section */
 		A0602D8CAA6745BA9B5C6244 /* AbdfaithMobileAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AbdfaithMobileAIApp.swift; sourceTree = "<group>"; };
-		B96F9D57EE3B49C49D2314EE /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/ChatMessage.swift; sourceTree = "<group>"; };
-		062FF676538042F39D2E7A14 /* GgufModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/GgufModel.swift; sourceTree = "<group>"; };
-		F15736539EC54920A85FE952 /* InferenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/InferenceService.swift; sourceTree = "<group>"; };
-		EAE8542F48C24EA68848A98D /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/KeychainHelper.swift; sourceTree = "<group>"; };
-		D3E7C454396D477D8F17F59B /* ModelStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/ModelStore.swift; sourceTree = "<group>"; };
-		658A3816688B40F592E80167 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ChatView.swift; sourceTree = "<group>"; };
-		19B73483A2C549A2BEDB1F21 /* DocumentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/DocumentsView.swift; sourceTree = "<group>"; };
-		4338D91BE4D34BBC8E3F8CD9 /* ModelsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ModelsView.swift; sourceTree = "<group>"; };
-		7FC9839C35844739AEE8FD54 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/SettingsView.swift; sourceTree = "<group>"; };
+		B96F9D57EE3B49C49D2314EE /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessage.swift; sourceTree = "<group>"; };
+		062FF676538042F39D2E7A14 /* GgufModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GgufModel.swift; sourceTree = "<group>"; };
+		F15736539EC54920A85FE952 /* InferenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InferenceService.swift; sourceTree = "<group>"; };
+		EAE8542F48C24EA68848A98D /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		D3E7C454396D477D8F17F59B /* ModelStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelStore.swift; sourceTree = "<group>"; };
+		658A3816688B40F592E80167 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		19B73483A2C549A2BEDB1F21 /* DocumentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentsView.swift; sourceTree = "<group>"; };
+		4338D91BE4D34BBC8E3F8CD9 /* ModelsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelsView.swift; sourceTree = "<group>"; };
+		7FC9839C35844739AEE8FD54 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		99659C03F21A4A24AE282519 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		30660494E617429C93D0618F /* AbdfaithMobileAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AbdfaithMobileAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
